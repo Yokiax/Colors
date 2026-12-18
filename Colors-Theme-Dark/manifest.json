@@ -1,0 +1,36 @@
+{
+  "description": "Colors after dark with cool and warm paint splashes over midnight blue.",
+  "manifest_version": 3,
+  "name": "Colors Dark",
+  "theme": {
+    "colors": {
+      "bookmark_text": [ 237, 245, 255 ],
+      "button_background": [ 0, 0, 0, 0 ],
+      "frame": [ 32, 42, 67 ],
+      "ntp_background": [ 13, 25, 43 ],
+      "ntp_text": [ 237, 245, 255 ],
+      "tab_background_text": [ 237, 245, 255 ],
+      "tab_text": [ 237, 245, 255 ],
+      "toolbar": [ 24, 36, 57 ],
+      "frame_inactive": [ 40, 57, 79 ],
+      "omnibox_background": [ 13, 30, 52 ],
+      "omnibox_text": [ 237, 245, 255 ],
+      "toolbar_text": [ 237, 245, 255 ]
+    },
+    "images": {
+      "theme_ntp_background": "images/theme_ntp_background.png",
+      "theme_toolbar": "images/theme_toolbar.png",
+      "theme_frame_overlay": "images/theme_frame_overlay.png",
+      "theme_tab_background": "images/theme_tab_background.png"
+    },
+    "properties": {
+      "ntp_background_alignment": "left top",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    },
+    "tints": {
+      "buttons": [ -1, -1, 0.9 ]
+    }
+  },
+  "version": "0.4.3"
+}

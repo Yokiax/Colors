@@ -1,6 +1,5 @@
-# Colors - Theme
+# Colors
 
-A colorful 'paint splashes' Google chrome theme.
-The theme is suitable for desktops with a screen resolution of up to 2560x1600.  
+The light theme uses a glacier blue frame (`#CDE7EF`) and layered paint splashes across the top of the window.
 
-Available in the [Chrome Webstore](https://chrome.google.com/webstore/detail/colors/lhbgjlhhonbdjfdoiklbbkejcipkbnac)
+[Installation instructions](../README.md) · [Original Colors on the Chrome Web Store](https://chromewebstore.google.com/detail/colors/lhbgjlhhonbdjfdoiklbbkejcipkbnac)
