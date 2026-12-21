@@ -1,5 +1,7 @@
 # Colors
 
+[![Downloads](https://img.shields.io/github/downloads/Yokiax/Colors/total)](https://github.com/Yokiax/Colors/releases/latest)
+
 This fork builds on the original Colors theme for Chrome with two changes.
 
 1. **Improved vertical tabs.** [Colors](Colors-Theme/) gives the vertical tab strip a solid glacier blue background so the paint splashes no longer appear cropped along the side. Horizontal tabs keep the original layered paint effect.
